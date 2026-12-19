@@ -2,7 +2,7 @@
 
 # IMSI Catcher Detection
 
-[![Research Paper](https://img.shields.io/badge/Read_Full_Research_Paper-PDF-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./IMSI_Catcher_Report.pdf)
+[![Project Report](https://img.shields.io/badge/Read_Full_Project_Report-PDF-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./IMSI_Catcher_Report.pdf)
 
 **What if the network ID looks familiar, but the connection behaves differently?**
 
